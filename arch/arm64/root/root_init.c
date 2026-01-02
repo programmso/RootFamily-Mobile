@@ -5,6 +5,7 @@
 static int __init root_init(void)
 {
     printk(KERN_INFO "[ROOT] Root Family Kernel initialized\n");
+root_android_init();
     return 0;
 }
 
