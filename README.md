@@ -8,3 +8,8 @@ Features:
 - Root power manager
 - Root security mode
 - Android compatibility (future)
+
+Base kernel:
+- Linux mainline / LTS
+- ARM64
+- Mobile-oriented fork for Root Family
