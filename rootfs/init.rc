@@ -1,0 +1,8 @@
+on boot
+    mount proc /proc proc
+    mount sysfs /sys sysfs
+
+service root_shell /bin/sh
+    class main
+    user root
+    oneshot
